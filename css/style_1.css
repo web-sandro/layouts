@@ -1,0 +1,32 @@
+.container {
+    display: flex;
+}
+.header-box {
+    height: 150px;
+    background-color: #eebd1d;
+}
+.main-box {
+    display: flex;
+}
+.main-box-1 {
+    display: flex;
+    width: 250px;
+    height: 650;
+    background-color: #3ec1fd;
+}
+.main-box-2 {
+    display: flex;
+    width: 1400px;
+    height: 650px;
+    background-color: #c2f77e;
+}
+.main-box-3 {
+    display: flex;
+    width: 250px;
+    height: 650px;
+    background-color: #33628f;
+}
+.footer-box {
+    height: 150px;
+    background-color: #0f0f0f;
+}
